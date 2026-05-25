@@ -46,7 +46,7 @@ gem "kamal", require: false
 gem "thruster", require: false
 
 # Use Active Storage variants [https://guides.rubyonrails.org/active_storage_overview.html#transforming-images]
-gem "image_processing", "~> 1.2"
+gem "image_processing", "~> 2.0"
 
 group :development, :test do
   # See https://guides.rubyonrails.org/debugging_rails_applications.html#debugging-with-the-debug-gem
@@ -62,7 +62,7 @@ group :development, :test do
   gem "rubocop-rails-omakase", require: false
   gem "rspec-rails", "~> 8.0"
   gem "factory_bot_rails", "~> 6.5"
-  gem "faker", "~> 3.6"
+  gem "faker", "~> 3.8"
   gem "webmock", "~> 3.26"
 end
 
@@ -86,6 +86,6 @@ gem "faraday", "~> 2.14"
 gem "simplecov", "~> 0.22.0", group: :test
 gem "database_cleaner-active_record", "~> 2.2", group: :test
 gem "shoulda-matchers", "~> 7.0", group: :test
-gem "cucumber", "~> 10.2", group: :test
+gem "cucumber", "~> 11.0", group: :test
 
 gem "cssbundling-rails", "~> 1.4"
